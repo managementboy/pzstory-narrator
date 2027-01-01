@@ -2,6 +2,8 @@
 
 An in-game AI narrator for **Project Zomboid Build 42**.
 
+[How I built the narrator and traced its invented details back to my code](https://elkin.de/i-built-an-ai-narrator-into-project-zomboid-every-lie-it-told-was-mine/?utm_source=github&utm_medium=readme&utm_campaign=pzstory-narrator)
+
 Press a key. The game pauses, a 1993 handheld opens on screen, and a language
 model writes the next page of your story — live, from the actual state of your
 save. Not a summary. A page of prose about the person you are playing, in the
